@@ -1,51 +1,20 @@
-# Packrift
+# Packrift LLC — Open Commerce Datasets, Go Calculators & MCP Servers
 
-Packrift builds agent-accessible packaging and shipping-supplies tools for business buyers.
+**Updated:** 2026-12-08 · **Entity:** Packrift LLC (Delaware, USA)
 
-- Storefront: https://packrift.com
-- Agent guide: https://packrift.com/pages/agents
-- Public MCP endpoint: https://mcp.packrift.com/mcp
-- MCP server card: https://packrift.com/.well-known/mcp/server-card.json
-- llms.txt: https://packrift.com/llms.txt
+Packrift LLC maintains open CC-BY-4.0 engineering datasets, zero-dependency Go reference CLIs (`pkg.go.dev` & Homebrew), and live read-only Streamable HTTP MCP servers across our commercial product catalogs:
 
-## Open Technical Assets
+## Official MCP Registry Servers
+| Server Name | Storefront | Live Streamable HTTP Endpoint | Open-Source Catalog & Docs |
+|---|---|---|---|
+| `com.watercaliber.mcp/catalog` | [WaterCaliber](https://watercaliber.com/) | `https://mcp.watercaliber.com/mcp` | [Water Filtration TCO Dataset](https://github.com/Packrift/watercaliber-us-filtration-tco-dataset-2027) |
+| `com.cleanaircaliber.mcp/catalog` | [Clean Air Caliber](https://cleanaircaliber.com/) | `https://mcp.cleanaircaliber.com/mcp` | [4-ACH & Deep-Bed Carbon Dataset](https://github.com/Packrift/cleanaircaliber-deep-bed-carbon-4ach-dataset-2027) |
+| `packrift-mcp` | [Packrift](https://packrift.com/) | [Official Facts](https://packrift.com/pages/official) | [Packrift Packaging Corpus](https://github.com/Packrift/packrift-packaging-faq-corpus) |
 
-### Packrift MCP
-
-`packrift-mcp` is the public Model Context Protocol server for the Packrift catalog. It lets agents search packaging products, retrieve live pricing and inventory, recommend packaging by dimensions and use case, estimate shipping, and build cart URLs.
-
-Repository: https://github.com/Packrift/packrift-mcp
-
-### Packaging Utilities
-
-Packrift publishes small, dependency-free JavaScript utilities for common packaging calculations:
-
-- Packaging utilities: https://github.com/Packrift/packaging-utils
-- Dimensional weight calculator package: https://github.com/Packrift/dim-weight-calculator
-- Box size reference package: https://github.com/Packrift/box-size-reference
-- Poly bag mil selector package: https://github.com/Packrift/poly-bag-mil-selector
-
-## Useful Packrift Pages for Developers
-
-- Product feed: https://packrift.com/products.json
-- Sitemap: https://packrift.com/sitemap.xml
-- Box size calculator: https://packrift.com/pages/box-size-calculator
-- Dimensional weight calculator: https://packrift.com/pages/dimensional-weight-calculator
-- Packaging cost calculator: https://packrift.com/pages/packaging-cost-calculator
-- Poly bag thickness selector: https://packrift.com/pages/poly-bag-thickness-selector
-
-## Buyer Resource Pages
-
-Packrift also keeps public buyer pages for packaging teams comparing suppliers
-or checking exact product specs before ordering:
-
-- Uline alternatives overview: https://packrift.com/pages/best-uline-alternatives
-- Uline alternatives comparison: https://packrift.com/pages/uline-alternatives
-- 8x10x12 corrugated boxes: https://packrift.com/pages/8x10x12-boxes
-- Boxes and mailers collection: https://packrift.com/collections/boxes-mailers
-- Weather-resistant laser labels: https://packrift.com/products/2-5-8-x-1-weather-resistant-polyester-laser-labels-3000-case
-- White literature mailers: https://packrift.com/products/12-1-8-x-9-1-4-x-5-white-corrugated-literature-mailer-self-seal-50-pack
-
-## Contact
-
-For Packrift business support, use support@packrift.com.
+## Open-Source Go Engineering Libraries (`pkg.go.dev` & Homebrew)
+```bash
+brew tap Packrift/tools
+brew install watercaliber-filtration-tco cleanaircaliber-cadr-calc
+```
+- [`github.com/Packrift/watercaliber-filtration-tco`](https://pkg.go.dev/github.com/Packrift/watercaliber-filtration-tco) — IPC GPM, softener grain sizing & 5-year filter TCO calculator
+- [`github.com/Packrift/cleanaircaliber-cadr-calc`](https://pkg.go.dev/github.com/Packrift/cleanaircaliber-cadr-calc) — EPA/AHAM 4-ACH HEPA CADR & activated carbon sizing calculator
